@@ -1,0 +1,25 @@
+[workspace]
+members = [
+    "crates/sp-model",
+    "crates/sp-collect",
+    "crates/sp-platform-win",
+    "crates/sp-platform-linux",
+    "crates/sp-platform-mac",
+    "crates/sp-diagnostics",
+    "crates/sp-storage",
+    "crates/sp-warranty",
+    "crates/sp-privacy",
+    "crates/sp-helper",
+    "apps/desktop/src-tauri",
+]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.101"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
